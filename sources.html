@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Digital Zine</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+
+    <style>
+        .title-box {
+            background: #800020;
+            color: white;
+            padding: 25px 35px;
+            display: inline-block;
+            border-radius: 12px;
+            font-size: 2rem;
+            font-weight: 800;
+            letter-spacing: 2px;
+            margin-top: 20px;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+
+        p {
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+
+        .sources-list {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .sources-list li {
+            margin-bottom: 10px;
+            word-break: break-all;
+        }
+
+        .sources-list a {
+            color: #800020;
+            text-decoration: none;
+        }
+
+        .sources-list a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="header">
+    <nav class="navbar">
+        <ul class="navbar__menu">
+            <li class="navbar__item">
+                <a href="index.html" class="navbar__links">Home</a>
+            </li>
+            <li class="navbar__item">
+                <a href="page1.html" class="navbar__links">About</a>
+            </li>
+            <li class="navbar__item">
+                <a href="page2.html" class="navbar__links">Visual Style</a>
+            </li>
+            <li class="navbar__item">
+                <a href="page3.html" class="navbar__links">Impact</a>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <h1 class="title-box">SOURCES</h1>
+
+    <ul class="sources-list">
+        <li><a href="https://www.pinterest.com/pin/987766130795896626/" target="_blank">Pinterest 1</a></li>
+        <li><a href="https://www.pinterest.com/pin/987766130795896609/" target="_blank">Pinterest 2</a></li>
+        <li><a href="https://www.pinterest.com/pin/987766130795896601/" target="_blank">Pinterest 3</a></li>
+        <li><a href="https://www.pinterest.com/pin/987766130795896496/" target="_blank">Pinterest 4</a></li>
+        <li><a href="https://www.pinterest.com/pin/987766130795896388/" target="_blank">Pinterest 5</a></li>
+        <li><a href="https://www.pinterest.com/pin/987766130795896070/" target="_blank">Pinterest 6</a></li>
+        <li><a href="https://www.pinterest.com/pin/987766130795896332/" target="_blank">Pinterest 7</a></li>
+        <li><a href="https://www.pinterest.com/pin/987766130795879804/" target="_blank">Pinterest 8</a></li>
+        <li><a href="https://www.pinterest.com/pin/987766130795879851/" target="_blank">Pinterest 9</a></li>
+        <li><a href="https://www.pinterest.com/pin/18647785951828549/" target="_blank">Pinterest 10</a></li>
+        <li><a href="https://www.pinterest.com/pin/650066527506418960/" target="_blank">Pinterest 11</a></li>
+        <li><a href="https://www.pinterest.com/pin/25825397860532223/" target="_blank">Pinterest 12</a></li>
+        <li><a href="https://velascarves.com/products/pink-chantilly-plaid" target="_blank">Velascarves Product</a></li>
+        <li><a href="https://www.pinterest.com/pin/1046031451420725579/" target="_blank">Pinterest 13</a></li>
+        <li><a href="https://substack.com/home/post/p-152956004" target="_blank">Substack Post 1</a></li>
+        <li><a href="https://substack.com/home/post/p-179555339" target="_blank">Substack Post 2</a></li>
+    </ul>
+
+    <section>
+        <section class="p5-wrap" id="poster-bg-section">
+            <div class="p5-layer" id="poster-bg-layer"></div>
+            <div class="p5-content"></div>
+        </section>
+    </section>
+
+</main>
+
+<script src="sketch.js"></script>
+
+</body>
+</html>
